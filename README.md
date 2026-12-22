@@ -1,60 +1,45 @@
 # Hackathon Projects
 
-This repository contains projects I built during hackathons, organized by event and year.
+I’m Alex Traistaru, an Automation and Computer Science student at UPB. This repository brings together six projects I worked on with teammates at hackathons.
 
-## About
+Each folder contains the code for one project. Some interfaces and comments are in Romanian.
 
-These are team-based hackathon projects covering multiple areas such as web development, machine learning, database integration, and product prototyping.
+## 2026
 
-Each folder contains the code and assets for a specific hackathon submission. The goal of this repository is to keep all hackathon work in one place and provide a clear overview of the projects I contributed to.
+### [SIE — CodeQuest](SIE-2026/)
 
-## Hackathons Included
+**Team DarkVeb · 2nd place**
 
-### 1) ZebraHack 2024
-- **Folder:** `Zebrahack_2024`
-- **My Contribution:** JavaScript development: Implemented JavaScript functionality for the project (frontend logic / interactive behavior).
-- **Skills highlighted:** JavaScript, teamwork, rapid prototyping under time constraints
+We built an Android app for assigning tasks and tracking who delegates work to whom. Users can follow a task’s history, manage groups, and receive notifications.
 
-### 2) SIE (Serviciul de informatii externe) 2025
-- **Folder:** `SIE-2025`
-- **My Contribution:** Database integration, task creation/editing features, and part of the design: I worked on connecting the application to the database, implementing task creation and task editing functionality, and contributing to UI/design improvements.
-- **Skills highlighted:** Database integration, CRUD logic, backend/frontend collaboration, UI improvements
+**Tools** — Java, Android, Room, Python, FastAPI, SQLite
 
-### 3) HackItAll PPC 2025
-- **Folder:** `Hackitall_PPC_2025`
-- **My Contribution:** Machine learning (Random Forest and Random Classifier): I implemented and tested machine learning models, including Random Forest and a random classifier baseline, for the hackathon solution.
-- **Skills highlighted:** Python, machine learning, model experimentation, fast iteration
+### [Adobe Hackathon — Ad Fatigue Agent](Adobe_Hackathon_2026/)
 
-### 4) Innovation Labs 2026 — Prosumer Bill & Solar Assistant
+A teammate and I built a tool that uses simulated campaign data to spot when ads start losing performance. It suggests changes to the ads and the campaign budget. I helped build and connect the different parts of the demo.
 
-- **Folder:** `Innovation_Labs_2026`
-- **Project:** Web and mobile application for Romanian household prosumers, featuring electricity bill analysis, inverter data integration, solar forecasting, system optimization, and regulation alerts.
-- **My Contribution:** Prototype testing, implementation of some functionalities and project documentation. 
-- **Technologies:** Python, Streamlit, FastAPI, React Native, TypeScript, SQLite, scikit-learn.
+**Tools** — Python, FastAPI, React, TypeScript, Adobe React Spectrum, scikit-learn, LightGBM
 
-### 5) Adobe Hackathon 2026 — Ad Fatigue Agent
+### [Innovation Labs — Prosumer Bill & Solar Assistant](Innovation_Labs_2026/)
 
-- **Folder:** `Adobe_Hackathon_2026`
-- **Project:** AI-assisted advertising analytics platform that detects ad fatigue, diagnoses campaign performance issues, and proposes creative and budget optimizations. The hackathon demo uses simulated advertising data.
-- **My Contribution:** Co-developed the hackathon project with a teammate, contributing to implementation and integration.
-- **Technologies:** Python, FastAPI, React, TypeScript, Adobe React Spectrum, scikit-learn, LightGBM.
+This web and mobile app helps Romanian households with solar panels understand their electricity bills and estimate how much energy they will produce. I tested the prototype, helped implement features, and wrote documentation.
 
-## Technologies Used (across projects)
+**Tools** — Python, Streamlit, FastAPI, React Native, TypeScript, SQLite, scikit-learn
 
-Depending on the hackathon project, this repository includes work with:
-- JavaScript
-- Python
-- HTML / CSS
-- Java
-- Databases / SQL integration
+## 2025
 
-## Notes
+### [HackItAll PPC](Hackitall_PPC_2025/)
 
-- Some files, comments, or documentation may be in Romanian because these projects were developed in local academic / hackathon team contexts.
-- This repository is organized as a collection of hackathon projects rather than a single standalone application.
+I trained and tested a Random Forest model and compared its predictions with a classifier that guesses at random.
 
-## Author
+**Tools** — Python, machine learning
 
-**Alex Traistaru**  
-Computer Science / Automation student (UPB)  
-Hackathon participant focused on software, ML, and applied engineering projects
+### [SIE — Serviciul de Informații Externe](SIE-2025/)
+
+I connected the app to its database, built the features for creating and editing tasks, and helped improve the interface.
+
+## 2024
+
+### [ZebraHack](Zebrahack_2024/)
+
+I wrote JavaScript for the interactive parts of the website.
