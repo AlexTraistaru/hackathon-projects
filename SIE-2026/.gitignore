@@ -1,0 +1,16 @@
+.gradle/
+.idea/
+**/build/
+local.properties
+*.iml
+*.jks
+*.keystore
+*.db
+*.db-shm
+*.db-wal
+**/__pycache__/
+**/.venv/
+**/.env
+**/tls/
+**/jwt.key
+*.bak
